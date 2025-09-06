@@ -1,0 +1,70 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.caixas {
+    width: 10px;
+    border: none;
+    border-bottom: 1px solid black;
+    margin: 0 5px;
+    pointer-events: none;
+}
+
+.btn-alfabeto {
+    margin: 3px;         /* espaço entre os botões */
+    cursor: pointer; 
+    color: black;
+    background-color: rgb(250, 238, 148);
+    border-radius: 5px; 
+      /* mãozinha ao passar o mouse */
+}
+
+#botoes {
+    display: block;
+    max-width: 300px;
+    justify-content: center;
+}
+#menssagem{
+    font-size: 20px;
+}
+.titulo{
+    text-align: center;
+    background-color: rgb(250, 238, 148);
+    color: black;
+    height: 40px;
+    margin-bottom: -10px;
+}
+.subtitulo{
+    font-size: 20px;
+    text-align: center;
+    font-weight: 50;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.sub{
+    font-size: 15px;
+    margin-left: 20px;
+     font-weight: 50;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
+  .tema{
+    font-weight: 50;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(250, 238, 148);
+    border-radius: 40px;
+    text-align: center;
+    color: black;
+  } 
+  #limpabotoes{
+    background-color: rgb(250, 238, 148);
+    width: 200px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    color: black;
+    height: 30px;
+  }
+
